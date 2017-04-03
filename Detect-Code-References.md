@@ -1,5 +1,5 @@
 ### Detect code references
-![](Detect%20Code References_DetectCodeReferences.png)
+![](Detect%20Code%20References_DetectCodeReferences.png)
 
 This feature helps finding orphan strings that are no longer used. If enabled it shows a new column beside the key, displaying the count of possible references to this key found in code. If you hover the mouse over the column, a tool tip shows the location and context of the detected reference.
 The engine does not fully parse the source code, but is using a simple text look up algorithm searching for several patterns like ResourceFile.ResourceKey or ResourceFile->ResourceKey; it may also count references in commented code, or maybe other occurrences of any of the patterns, so even if a resources count is greater than zero it may not be used. 

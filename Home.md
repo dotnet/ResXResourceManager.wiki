@@ -1,5 +1,7 @@
 # Installation
 
+![Translations](Automatic%20Translations_Translations.png)
+
 ### Visual Studio Extension
 Use the Visual Studio Extension Manager (search for RESX), 
 install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=TomEnglert.ResXManager), 

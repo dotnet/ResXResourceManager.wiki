@@ -25,7 +25,7 @@ The window will show all ResX based resources in the directory and all sub direc
 It will simply group the resources by the nearest project file in the directory tree; 
 no solution will be parsed, so if you don't have a clean directory, orphan or stale copies of resource or project files will appear in the list as well.
 
-![Standalone](Documentation_standalone.png)
+![Standalone](Home_standalone.png)
 
 ### All versions
 When you select a resource file, all entries and their translations will be displayed in an editable grid. 

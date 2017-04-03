@@ -7,4 +7,4 @@ After selecting source and target language, all entires that have no translation
 
 All results can be reviewed by opening the combo box in the target column. The results are ordered by the quality of the translation that the service reports. If you had already a translation of the same term in your project, the quality is the number of occurrences of this translation. Existing translations will have a higher quality rank than translations by a service.
 
-![](Automatic Translations_Translations.png)
+![Translations](Automatic%20Translations_Translations.png)

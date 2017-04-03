@@ -17,14 +17,16 @@ The window will show all ResX based resources in the active solution.
 Navigating to a resource in the Solution Explorer will automatically select the resource in the ResX Resource Manager. 
 If you are using an integrated SCM, files will be checked out as you type.
 
-[[Documentation_Extension.png]]
+![Extension](./Documentation_Extension.png)
+
 ### Standalone
 Start the ResX Resource Manager and select a directory (usually the solutions directory) in the applications main menu. 
 The window will show all ResX based resources in the directory and all sub directories. 
 It will simply group the resources by the nearest project file in the directory tree; 
 no solution will be parsed, so if you don't have a clean directory, orphan or stale copies of resource or project files will appear in the list as well.
 
-[[Documentation_Standalone.png]]
+![Standalone](./Documentation_Standalone.png)
+
 ### All versions
 When you select a resource file, all entries and their translations will be displayed in an editable grid. 
 The first column displays the resource key, the second column the neutral resource, continued by one column per localized language. 

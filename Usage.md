@@ -1,4 +1,3 @@
-# Usage
 ### Visual Studio Extension
 ResX Resource Manager Extension can be found in the Tools and in the View|Other Windows menus of Visual Studio. 
 The window will show all ResX based resources in the active solution. 

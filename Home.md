@@ -1,3 +1,4 @@
-# ResX Resource Manager
+Select a topic to start with:
+
 ## [Installation](Installation)
 ## [Usage](Usage)

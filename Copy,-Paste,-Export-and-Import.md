@@ -12,11 +12,11 @@ You can change the mode to cell selection in the context menu of the main grid.
 
 Entire rows including a header column with the key and a header row with the language are copied: 
 
-    Key  | Comment |          | Comment.de | .de     
-    -----+---------+----------+------------+---------
-    Key1 |         | Neutral1 |            | German 1
-    -----+---------+----------+------------+---------
-    Key2 |         | Neutral2 |            | German 2
+| Key  | Comment   |           | Comment.de | .de      |
+|------|-----------|-----------|------------|----------|
+| Key1 |           | Neutral 1 |            | German 1 |
+| Key2 |           | Neutral 2 |            | German 2 |
+| Key3 | a comment | Neutral 3 |            | German 2 |
 
 When pasting in this mode, the same format is expected.
 You can remove full rows or entire columns, except for the first row or column.
@@ -37,11 +37,6 @@ even across multiple files or projects, and copy or paste it.
 There is no plausibility check in this mode - data is overwritten by position as selected.
 
 Delete, Cut and Invariant are not available in this mode, since they only apply to full rows.
-
-
-
-
-
 
 ### Excel export and import
 

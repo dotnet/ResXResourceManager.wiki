@@ -31,6 +31,7 @@ This project has integrated the [Data Grid Extensions](https://github.com/tom-en
 - [Copy, Paste, Export and Import](Copy,-Paste,-Export-and-Import)
 - [Snapshots](Snapshots)
 - [Scripting](Scripting)
+- [Spell Checker](Spell-Checker)
 
 **Note**: With the default settings this tool instantly saves the changes as soon as you leave a cell in the data grid. 
 There is no save button, and undo is limited to the local undo of the grid's cell. 

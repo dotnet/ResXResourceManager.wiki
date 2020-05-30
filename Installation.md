@@ -1,3 +1,8 @@
+###Outdated!
+
+The Documentation has moved to [dotnet/ResXResourceManager/Documentation](https://github.com/dotnet/ResXResourceManager/tree/master/Documentation)
+
+----
 ### Visual Studio Extension
 Use the Visual Studio Extension Manager (search for RESX), 
 install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=TomEnglert.ResXManager), 

@@ -1,3 +1,8 @@
+###Outdated!
+
+The Documentation has moved to [dotnet/ResXResourceManager/Documentation](https://github.com/dotnet/ResXResourceManager/tree/master/Documentation)
+
+----
 To automate localization tasks a Scripting Module is available.
 
 With this you can write Power Shell scripts that e.g.

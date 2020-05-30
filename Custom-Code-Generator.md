@@ -1,3 +1,8 @@
+###Outdated!
+
+The Documentation has moved to [dotnet/ResXResourceManager/Documentation](https://github.com/dotnet/ResXResourceManager/tree/master/Documentation)
+
+----
 - This option is only available in the Visual Studio Extension
 - This option is currently only supported for C# projects
 

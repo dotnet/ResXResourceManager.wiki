@@ -1,3 +1,8 @@
+###Outdated!
+
+The Documentation has moved to [dotnet/ResXResourceManager/Documentation](https://github.com/dotnet/ResXResourceManager/tree/master/Documentation)
+
+----
 ### The extension is always disabled after restarting VS
 The VSIX installer sometimes fails to remove the old version of an extension during update; if the same extension is installed twice, VS disables it.
 Solution: use https://github.com/remcoros/DuplicateExtensionFinder to remove duplicates.

@@ -1,3 +1,9 @@
+###Outdated!
+
+The Documentation has moved to [dotnet/ResXResourceManager/Documentation](https://github.com/dotnet/RyesXResourceManager/tree/master/Documentation)
+
+----
+
 ResXManager supports spell checking by using the default .Net spell checker.
 In order to enable spell checking for any language, you must have the corresponding .Net language pack installed.
 

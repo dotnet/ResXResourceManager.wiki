@@ -1,3 +1,8 @@
+###Outdated!
+
+The Documentation has moved to [dotnet/ResXResourceManager/Documentation](https://github.com/dotnet/ResXResourceManager/tree/master/Documentation)
+
+----
 You can copy and paste selected cells or rows or directly export entire resource tables to an Excel file if you prefer editing in another editor 
 or want to send it in a generic format to your translator. 
 

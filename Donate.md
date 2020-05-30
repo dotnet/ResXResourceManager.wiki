@@ -1,3 +1,8 @@
+###Outdated!
+
+The Documentation has moved to [dotnet/ResXResourceManager/Documentation](https://github.com/dotnet/ResXResourceManager/tree/master/Documentation)
+
+----
 ### Supporting the project
 
 If you think this is a great project, and want to help keeping it alive, you can show your appreciation by donating a small amount:
